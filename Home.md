@@ -20,10 +20,10 @@ The idea is basically to take a shipping container and add some smart features t
 
 **Sensor List**
 
-1.	Temperature sensor
-2.	Relative humidity sensor
-3.	Pressure(air)
-4.	Real time clock
-5.	RFID sensor
-7.	Contact Sensor
-8.	Load sensor
+* Temperature sensor
+* Relative humidity sensor
+* Pressure(air)
+* Real time clock
+* RFID sensor
+* Contact Sensor
+* Load sensor
