@@ -1,1 +1,0 @@
-![communication architecture](https://drive.google.com/file/d/1YIoIZ6NMMGswl4cLzLU8H-fLbkoDLq7K/view?usp=sharing)
