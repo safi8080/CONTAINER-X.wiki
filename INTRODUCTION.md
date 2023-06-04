@@ -20,7 +20,7 @@ The idea is basically to take a shipping container and add some smart features t
 
 **The modifications to idea - new**
 
-As mentioned as the project went to implementation due to unavailability of certain sensors or non-working of them. We were not able to include the features of tracking i.e. not time (as we can track time) but the location tracking. Additionally, we were able to add fire detection using fire sensor and anti theft monitoring system using magnetic contact sensor. Lastly, block chain element was added based on idea of implementing an overall smart container contract transaction.
+As mentioned as the project went to implementation due to unavailability of certain sensors or non-working of them. We were not able to include the features of tracking i.e. not time (as we can track time) but the location tracking. Additionally, we were able to add fire detection using fire sensor and anti theft monitoring system using magnetic contact sensor. Also, the aspect of corrective measure was not included instead only alarm would be triggered only if something goes wrong. Lastly, block chain element was added based on idea of implementing an overall smart container contract transaction.
 
 
 **Sensor List**
