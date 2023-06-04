@@ -6,8 +6,11 @@ including improved quality control, reduced risks, enhanced operational efficien
 trust among all parties involved.
 ------------------------------------------------------------------------------------------------
 Please refer to the report for details click below
-https://drive.google.com/file/d/1KJkXoCZQOuugehPDyTyljcDNAqtHkIXF/view?usp=sharing
+https://drive.google.com/file/d/1o-VdCN32hpB_XqEJFGeCppOkV40A8yKe/view?usp=sharing
 ------------------------------------------------------------------------------------------------
+
+
+
 //INDUSTRY 4.0 ENABLING TECHNOLOGIES
 //Smart Contract for Smart Container and Cold Chain Logistics
 
