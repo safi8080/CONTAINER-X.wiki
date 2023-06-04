@@ -3,9 +3,8 @@ In order to ensure a seamless and efficient transaction, all parties involved, n
 Owner, ContainerX, and Froicadona, have agreed to employ both smart containers and smart 
 contracts within the cold chain logistics operations. This integration offers several advantages, 
 including improved quality control, reduced risks, enhanced operational efficiency, and increased 
-trust among all parties involved.
+trust among all parties involved ............. Please refer to the report for details click below
 ------------------------------------------------------------------------------------------------
-Please refer to the report for details click below
 https://drive.google.com/file/d/1o-VdCN32hpB_XqEJFGeCppOkV40A8yKe/view?usp=sharing
 ------------------------------------------------------------------------------------------------
 
