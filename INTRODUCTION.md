@@ -25,10 +25,9 @@ As mentioned as the project went to implementation due to unavailability of cert
 
 **Sensor List**
 
-* Temperature sensor
-* Relative humidity sensor
-* Pressure(air)
+* DHT sensor
+* Buzzer
 * Real time clock
-* RFID sensor
-* Contact Sensor
-* Load sensor
+* IMU sensor
+* Magnetic Contact Sensor
+* Fire detection sensor
